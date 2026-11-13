@@ -301,7 +301,7 @@ line1 = SEP.join(line1_parts)
 # Each segment is (text, priority) - lower priority number = more important (dropped last).
 # When the joined line exceeds MAX_WIDTH, the highest-numbered priorities are dropped first.
 ctx_color = color_pct(ctx_pct_used)
-ctx_str = f"{ctx_color}{gauge}{N} {ctx_val}%"
+ctx_str = f"Context: {ctx_color}{gauge}{N} {ctx_val}%"
 if SHOW_CONTEXT_SIZE:
     ctx_str += f" of {ctx_label}"
 
@@ -354,7 +354,8 @@ if SHOW_COST and cost_usd > 0:
 
 # Duration
 if SHOW_DURATION:
-    line2_segments.append((f"{D}{format_duration(duration_ms)}{N}", 3))
+    # Con etiqueta: sin ella se confundía con la cuenta atrás de los límites «(2h15m)».
+    line2_segments.append((f"{D}Sesión: {format_duration(duration_ms)}{N}", 3))
 
 # Drop lowest-priority segments until line fits within MAX_WIDTH
 def build_line(segments):

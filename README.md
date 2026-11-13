@@ -4,8 +4,10 @@ Línea de estado para [Claude Code](https://code.claude.com/docs/en/statusline) 
 
 ```text
 ◆ Opus 5.5 │ mi-proyecto/main
-▰▰▱▱▱ 30% │ ↑12k ↓3.4k │ 5h: ▰▱▱▱▱ 23% (2h4m) │ 7d: ▰▰▱▱▱ 41% (2d7h) │ 12m34s
+Context: ▰▰▱▱▱ 30% │ ↑12k ↓3.4k │ 5h: ▰▱▱▱▱ 23% (2h4m) │ 7d: ▰▰▱▱▱ 41% (2d7h) │ Sesión: 12m34s
 ```
+
+Entre paréntesis, lo que falta para que se reinicie cada límite. «Sesión» es el tiempo que lleva abierta la sesión de Claude Code.
 
 ## Privacidad
 
